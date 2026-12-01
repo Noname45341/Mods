@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="All Rights Reserved"
+[[mods]]
+modId="lovs_night_events"
+version="0.9.5"
+displayName="Lovs Night Events"
+authors="Sauxezz"
+description="Addon for Lovs."
+[[dependencies.lovs_night_events]]
+modId="lovs"
+type="required"
+versionRange="[1.1.0-dev,)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.lovs_night_events]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.209,21.2)"
+side="BOTH"
+[[dependencies.lovs_night_events]]
+modId="minecraft"
+type="required"
+versionRange="[1.21.1,1.21.2)"
+side="BOTH"
+[[mixins]]
+config="night_events.mixins.json"
