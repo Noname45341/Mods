@@ -1,0 +1,29 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "pro.webhm.lovs.clothingworld.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CompanionCommandMixin",
+    "CompanionGripMixin",
+    "CompanionServiceAccess"
+  ],
+  "client": [
+    "NpcBuffersMixin",
+    "MouseMixin",
+    "TouchStockingMixin",
+    "StockingStateMixin",
+    "StockingPoseMixin",
+    "HandHudAccess",
+    "LiteSkinMixin",
+    "LiteBreastMixin",
+    "BraReleaseMixin",
+    "NightScreenMixin",
+    "NightClothingHandMixin",
+    "NightClothingCameraMixin",
+    "WardrobeTouchAccess"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
