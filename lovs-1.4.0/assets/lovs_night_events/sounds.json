@@ -1,0 +1,7 @@
+{
+  "music.quiet_night": {
+    "sounds": [
+      {"name": "lovs_night_events:quiet_night", "stream": true}
+    ]
+  }
+}
