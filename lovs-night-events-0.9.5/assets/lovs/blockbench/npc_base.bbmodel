@@ -1,0 +1,46 @@
+{
+  "meta": {"format_version": "4.10", "model_format": "free", "box_uv": true},
+  "name": "AoT NPC base rig",
+  "model_identifier": "aotnpc:npc_base",
+  "visible_box": [2, 3, 0],
+  "variable_placeholders": "",
+  "resolution": {"width": 64, "height": 64},
+  "elements": [
+    {"name":"head","box_uv":true,"from":[-4,24,-4],"to":[4,32,4],"origin":[0,24,0],"uv_offset":[0,0],"uuid":"10000000-0000-0000-0000-000000000001"},
+    {"name":"chest","box_uv":true,"from":[-4,18,-2],"to":[4,24,2],"origin":[0,18,0],"uv_offset":[16,16],"uuid":"10000000-0000-0000-0000-000000000002"},
+    {"name":"body","box_uv":true,"from":[-4,12,-2],"to":[4,18,2],"origin":[0,12,0],"uv_offset":[16,22],"uuid":"10000000-0000-0000-0000-000000000003"},
+    {"name":"right_arm","box_uv":true,"from":[-8,17,-2],"to":[-4,24,2],"origin":[-5,22,0],"uv_offset":[40,16],"uuid":"10000000-0000-0000-0000-000000000004"},
+    {"name":"right_forearm","box_uv":true,"from":[-8,12,-2],"to":[-4,19,2],"origin":[-6,18,0],"uv_offset":[40,21],"uuid":"10000000-0000-0000-0000-000000000005"},
+    {"name":"left_arm","box_uv":true,"from":[4,17,-2],"to":[8,24,2],"origin":[5,22,0],"uv_offset":[32,48],"uuid":"10000000-0000-0000-0000-000000000006"},
+    {"name":"left_forearm","box_uv":true,"from":[4,12,-2],"to":[8,19,2],"origin":[6,18,0],"uv_offset":[32,53],"uuid":"10000000-0000-0000-0000-000000000007"},
+    {"name":"right_leg","box_uv":true,"from":[-4,5,-2],"to":[0,12,2],"origin":[-2,12,0],"uv_offset":[0,16],"uuid":"10000000-0000-0000-0000-000000000008"},
+    {"name":"right_shin","box_uv":true,"from":[-4,0,-2],"to":[0,7,2],"origin":[-2,6,0],"uv_offset":[0,21],"uuid":"10000000-0000-0000-0000-000000000009"},
+    {"name":"left_leg","box_uv":true,"from":[0,5,-2],"to":[4,12,2],"origin":[2,12,0],"uv_offset":[16,48],"uuid":"10000000-0000-0000-0000-000000000010"},
+    {"name":"left_shin","box_uv":true,"from":[0,0,-2],"to":[4,7,2],"origin":[2,6,0],"uv_offset":[16,53],"uuid":"10000000-0000-0000-0000-000000000011"}
+  ],
+  "outliner": [
+    {"name":"root","origin":[0,0,0],"uuid":"20000000-0000-0000-0000-000000000001","export":true,"isOpen":true,"children":[
+      {"name":"body","origin":[0,12,0],"uuid":"20000000-0000-0000-0000-000000000002","export":true,"isOpen":true,"children":[
+        "10000000-0000-0000-0000-000000000003",
+        {"name":"chest","origin":[0,18,0],"uuid":"20000000-0000-0000-0000-000000000003","export":true,"isOpen":true,"children":[
+          "10000000-0000-0000-0000-000000000002",
+          {"name":"head","origin":[0,24,0],"uuid":"20000000-0000-0000-0000-000000000004","export":true,"isOpen":true,"children":[
+            "10000000-0000-0000-0000-000000000001",
+            {"name":"eyes_open","origin":[0,28,-4],"uuid":"20000000-0000-0000-0000-000000000005","export":true,"children":[]},
+            {"name":"eyes_closed","origin":[0,28,-4.01],"uuid":"20000000-0000-0000-0000-000000000006","export":true,"visibility":false,"children":[]},
+            {"name":"hair_front","origin":[0,31,-4.5],"uuid":"20000000-0000-0000-0000-000000000007","export":true,"children":[]},
+            {"name":"hair_back","origin":[0,31,4.5],"uuid":"20000000-0000-0000-0000-000000000008","export":true,"children":[]},
+            {"name":"left_ear","origin":[4,28,0],"uuid":"20000000-0000-0000-0000-000000000009","export":true,"children":[]},
+            {"name":"right_ear","origin":[-4,28,0],"uuid":"20000000-0000-0000-0000-000000000010","export":true,"children":[]}
+          ]},
+          {"name":"right_arm","origin":[-5,22,0],"uuid":"20000000-0000-0000-0000-000000000011","export":true,"children":["10000000-0000-0000-0000-000000000004",{"name":"right_forearm","origin":[-6,18,0],"uuid":"20000000-0000-0000-0000-000000000012","export":true,"children":["10000000-0000-0000-0000-000000000005"]}]},
+          {"name":"left_arm","origin":[5,22,0],"uuid":"20000000-0000-0000-0000-000000000013","export":true,"children":["10000000-0000-0000-0000-000000000006",{"name":"left_forearm","origin":[6,18,0],"uuid":"20000000-0000-0000-0000-000000000014","export":true,"children":["10000000-0000-0000-0000-000000000007"]}]}
+        ]}
+      ]},
+      {"name":"right_leg","origin":[-2,12,0],"uuid":"20000000-0000-0000-0000-000000000015","export":true,"children":["10000000-0000-0000-0000-000000000008",{"name":"right_shin","origin":[-2,6,0],"uuid":"20000000-0000-0000-0000-000000000016","export":true,"children":["10000000-0000-0000-0000-000000000009"]}]},
+      {"name":"left_leg","origin":[2,12,0],"uuid":"20000000-0000-0000-0000-000000000017","export":true,"children":["10000000-0000-0000-0000-000000000010",{"name":"left_shin","origin":[2,6,0],"uuid":"20000000-0000-0000-0000-000000000018","export":true,"children":["10000000-0000-0000-0000-000000000011"]}]}
+    ]}
+  ],
+  "textures": [],
+  "animations": []
+}

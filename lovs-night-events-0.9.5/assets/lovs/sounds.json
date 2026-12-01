@@ -1,0 +1,20 @@
+{
+  "music.yuno_hide_seek": {
+    "sounds": [
+      {
+        "name": "lovs:music/never_sleeping_28",
+        "stream": true
+      }
+    ]
+  },
+  "together.heartbeat": {
+    "sounds": [
+      "lovs:together_heartbeat"
+    ]
+  },
+  "together.kiss": {
+    "sounds": [
+      "lovs:together_kiss"
+    ]
+  }
+}
